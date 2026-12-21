@@ -1,11 +1,14 @@
 # Intelligent CPU Scheduler
 
-[![GitHub License](https://img.shields.io/github/license/asish-1611/Intelligent_CPU_Schedular)](https://github.com/asish-1611/Intelligent_CPU_Schedular/blob/main/LICENSE)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 
 A modern web-based visualization tool for understanding CPU scheduling algorithms through interactive simulations.
+
+**Live demo:** https://intelligent-cpu-scheduler-theta.vercel.app
+
+Built as a team project at Lovely Professional University (March 2025) to make Operating System scheduling concepts easy to see and compare.
 
 ## Features
 
@@ -119,4 +122,6 @@ A modern web-based visualization tool for understanding CPU scheduling algorithm
 ### Installation
 1. Clone the repository:
    ```bash
-   git clone https://github.com/asish-1611/Intelligent_CPU_Schedular.git
+   git clone https://github.com/Gnaneswar10/Intelligent_CPU_scheduler.git
+   ```
+2. Open `index.html` in a browser, or serve the folder with any static web server.
